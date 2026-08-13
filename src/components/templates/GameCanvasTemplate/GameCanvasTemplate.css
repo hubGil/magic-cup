@@ -3,6 +3,10 @@
   inset: 0;
   width: 100vw;
   height: 100vh;
+  /* 100vh soma a barra de endereço em navegadores mobile e corta conteúdo;
+     dvh reflete a altura visível real quando suportado. */
+  height: 100dvh;
+  overflow: hidden;
 }
 
 .game-canvas-template__canvas {

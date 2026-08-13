@@ -31,7 +31,7 @@ export function GameCanvasTemplate() {
         <OrbitControls
           enablePan={false}
           minDistance={4}
-          maxDistance={9}
+          maxDistance={11}
           minPolarAngle={Math.PI / 6}
           maxPolarAngle={Math.PI / 2.3}
         />

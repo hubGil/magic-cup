@@ -2,6 +2,7 @@ import { ContactShadows } from '@react-three/drei'
 import type { GamePhase } from '../../../hooks/useShellGame'
 import { KraftBox } from '../../atoms/KraftBox/KraftBox'
 import { CupsRow } from '../../molecules/CupsRow/CupsRow'
+import { ResponsiveCamera } from './ResponsiveCamera'
 
 type GameSceneProps = {
   order: number[]
@@ -20,6 +21,7 @@ export function GameScene(props: GameSceneProps) {
   return (
     <>
       <color attach="background" args={['#1b1712']} />
+      <ResponsiveCamera />
 
       <ambientLight intensity={0.55} />
       <directionalLight
