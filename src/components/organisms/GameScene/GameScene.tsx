@@ -1,12 +1,22 @@
 import { ContactShadows } from '@react-three/drei'
+import type { GamePhase } from '../../../hooks/useShellGame'
 import { KraftBox } from '../../atoms/KraftBox/KraftBox'
 import { CupsRow } from '../../molecules/CupsRow/CupsRow'
+
+type GameSceneProps = {
+  order: number[]
+  ballCupId: number
+  phase: GamePhase
+  guessedCupId: number | null
+  isCorrect: boolean | null
+  onSelectCup: (cupId: number) => void
+}
 
 /**
  * Composição completa da cena: caixa kraft, os três copos e a iluminação
  * de três pontos que dá volume à cena sem depender de texturas externas.
  */
-export function GameScene() {
+export function GameScene(props: GameSceneProps) {
   return (
     <>
       <color attach="background" args={['#1b1712']} />
@@ -21,7 +31,7 @@ export function GameScene() {
       <directionalLight position={[-4, 3, -2]} intensity={0.35} />
 
       <KraftBox />
-      <CupsRow hiddenBallIndex={1} />
+      <CupsRow {...props} />
 
       <ContactShadows
         position={[0, -0.43, 0]}
