@@ -1,0 +1,36 @@
+:root {
+  --color-bg-top: #2b2622;
+  --color-bg-bottom: #0f0d0b;
+  --color-kraft-body: #7a5836;
+  --color-kraft-lid: #b3894f;
+  --color-cup: #f4efe6;
+  --color-cup-shade: #d8cfbe;
+  --color-ball: #c5453b;
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background: radial-gradient(
+    circle at 50% 30%,
+    var(--color-bg-top),
+    var(--color-bg-bottom)
+  );
+  overflow: hidden;
+  font-family: system-ui, sans-serif;
+}
